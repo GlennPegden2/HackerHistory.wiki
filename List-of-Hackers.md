@@ -33,7 +33,8 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | George Hotz |  geohot |   |   |   |   |
 |  |  The Jester, hacktivist |   |   |   |   |
 | Jonathan James |   |   |   |   |   |
-| Joe Engressia | Joybubbles, , Highrise Joe  |   |   |   |   |
+| Joe Engressia | Joybubbles, Highrise Joe  |   |   |   |   |
+| Jon Lech Johansen | |   |   |   | DeCSS  |
 | Dan Kaminsky | |   |   |   | DNS  |
 | Karl Koch | hagbard  |   |   |   |   |
 | Alan Kotok |   |   |   |   |   |
@@ -47,7 +48,7 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Gary Mckinnon  | Solo  |   |   |   |   |
 | Jude Milhon | St. Jude  |   |   |   |   |
 | Charlie Miller | St. Jude  |   |   |   | Apple products, Jeep  |
-| Kevin Mitnick  | Condor  |   |   |   |   |
+| Kevin Mitnick  | Condor  | USA | Pacific Bell, DEC  |   |   |
 |  | Mixter  |   |   |   |   |
 | Hector Monsegur | Sabu   |   |   |   |   |
 | HD Moore |   |   |   |   | Metasploit  |
@@ -65,11 +66,12 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Christien Rioux () | DilDog  |   |   |   |   |
 | Leonard Rose  |  Terminus |   |   |   |   |
 | Oxblood Ruffin |   |   |   |   |   |
-| Joanna Rutkowska |   |   |   |   |   |
+| Joanna Rutkowska |   |   |   |   | Rootkits, Qubes  |
 | Marco Ramilli |   |   |   |   |   |
 | Peter Samson |   |   |   |   |   |
 | Roman Seleznev  | Track2  |   |   |   |   |
 | Alisa Shevchenko |   |   |   |   |   |
+| Tsutomu Shimomura |   |   |   |   | Mitnick  |
 | Rich Skrenta |   |   |   |   |   |
 | Dmitry Sklyarov |   |   |   |   |   |
 | Edward Snowden |   |   |   |   |   |
