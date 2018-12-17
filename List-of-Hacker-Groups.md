@@ -1,4 +1,4 @@
-|Group Name   | Aliases  | Active  | Notable Members  |   |
+|Group Name   | Aliases  | Active  | Notable Members  | Associated Hacks   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
