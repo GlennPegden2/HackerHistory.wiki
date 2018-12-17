@@ -13,13 +13,17 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Max Butler   |   |   |   |   |   |
 | Brad Carter  | RBCP, Red box Chili Pepper  |   |   |   |    |
 | Jean-Bernard Condat  |   |   |   |   |    |
+| Jack Daniel |  |   | BSides, Security Weekly, Tenable  |   |   |
 | Kim Dotcom  |   |   |   |   |    |
 | John Draper  | Captain Crunch  |   |   |   |    |
 |   | Sir Dystic  |   |   |   |    |
 | Alexandra Elbakyan  |   |   |   |     |  |
+| Joe Engressia | Joybubbles, Highrise Joe  |   |   |   |   |
 | Nahshon Even-Chaim  | Phoenix  |   |   |   |   |
 | Ankit Fadia  |   |   |   |   |   |
 | Bruce Fancher  | Dead Lord  |   |   |   |   |
+| Rob Fuller | Mubix |   |   |   |   |
+| Travis Goodspeed  |  |   |   |   |   |
 | Joe Grand  | Kingpin  |   |   |   |   |
 | Richard Greenblatt |   |   |   |   |   |
 | Virgil Griffith  | Romanpoet  |   |   |   |   |
@@ -33,9 +37,9 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | George Hotz |  geohot |   |   |   |   |
 |  |  The Jester, hacktivist |   |   |   |   |
 | Jonathan James |   |   |   |   |   |
-| Joe Engressia | Joybubbles, Highrise Joe  |   |   |   |   |
 | Jon Lech Johansen | |   |   |   | DeCSS  |
 | Dan Kaminsky | |   |   |   | DNS  |
+| Dave Kennedy | ReL1k |   |   |   |   |
 | Karl Koch | hagbard  |   |   |   |   |
 | Alan Kotok |   |   |   |   |   |
 | Patrick K. Kroupa |Lord Digital   |   |   |   |   |
@@ -62,13 +66,14 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Tavis Ormandy  |   |   | Project Zero   |   |   |
 | Justin Tanner Petersen  | Agent Steal  |   |   |   |   |
 | Kevin Poulsen | Dark Dante   |   |   |   |   |
-| Grandmaster Ratte' |   |   |   |   |   |
+|  | Grandmaster Ratte'  |   |   |   |   |
 | Christien Rioux () | DilDog  | US  | L0pht  |   |   |
 | Leonard Rose  |  Terminus |   |   |   |   |
 | Oxblood Ruffin |   |   |   |   |   |
 | Joanna Rutkowska |   |   |   |   | Rootkits, Qubes  |
 | Marco Ramilli |   |   |   |   |   |
 | Peter Samson |   |   |   |   |   |
+| Jason Scott |  Sketch, SketchCow, The Slipped Disk. |   |   |   | Hacker History  |
 | Roman Seleznev  | Track2  |   |   |   |   |
 | Alisa Shevchenko |   |   |   |   |   |
 | Tsutomu Shimomura |   |   |   |   | Mitnick  |
@@ -85,7 +90,7 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Cris Thomas  | Space Rogue  |   |  L0pht  |   |   |
 | John Threat |   |   |   |   |   |
 |    | Topiary|  |   |   |   |
-|  | Tron , Boris Floricic  |   |   |   |   |
+| Boris Floricic | Tron | Ger   |   |   | Diplom  |
 | Justine Tunney |   |   |   |   |   |
 | Kimberley Vanvaeck | Gigabyte  |   |   |   |   |
 | Steve Wozniak | Woz  |   |   |   |   |
