@@ -47,7 +47,7 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Marc Mariffret | Chameleon  |   | Rhino9, FireEye  |   | Windows, Code Red  | 
 | Gary Mckinnon  | Solo  |   |   |   |   |
 | Jude Milhon | St. Jude  |   |   |   |   |
-| Charlie Miller | St. Jude  |   |   |   | Apple products, Jeep  |
+| Charlie Miller |  |   |   |   | Apple products, Jeep  |
 | Kevin Mitnick  | Condor  | USA | Pacific Bell, DEC  |   |   |
 |  | Mixter  |   |   |   |   |
 | Hector Monsegur | Sabu   |   |   |   |   |
@@ -63,7 +63,7 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Justin Tanner Petersen  | Agent Steal  |   |   |   |   |
 | Kevin Poulsen | Dark Dante   |   |   |   |   |
 | Grandmaster Ratte' |   |   |   |   |   |
-| Christien Rioux () | DilDog  |   |   |   |   |
+| Christien Rioux () | DilDog  | US  | L0pht  |   |   |
 | Leonard Rose  |  Terminus |   |   |   |   |
 | Oxblood Ruffin |   |   |   |   |   |
 | Joanna Rutkowska |   |   |   |   | Rootkits, Qubes  |
@@ -82,13 +82,13 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Kristina Svechinskaya |   |   |   |   |   |
 | Aaron Swartz |   |   |   |   |   |
 | Ehud Tenenbaum |   |   |   |   |   |
-| Cris Thomas  | Space Rogue  |   |   |   |   |
+| Cris Thomas  | Space Rogue  |   |  L0pht  |   |   |
 | John Threat |   |   |   |   |   |
 |    | Topiary|  |   |   |   |
 |  | Tron , Boris Floricic  |   |   |   |   |
 | Justine Tunney |   |   |   |   |   |
 | Kimberley Vanvaeck | Gigabyte  |   |   |   |   |
 | Steve Wozniak | Woz  |   |   |   |   |
-| Chris Wysopal | Weld Pond  |   |   |   |   |
+| Chris Wysopal | Weld Pond  |  L0pht  |   |   |   |
 | |  YTCracker  |   |   |   |   |
-| Peiter Zatko  | Mudge   |   |   |   |   |
+| Peiter Zatko  | Mudge   |   |  L0pht  |   |   |
