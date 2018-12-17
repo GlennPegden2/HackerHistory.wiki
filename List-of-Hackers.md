@@ -1,4 +1,4 @@
-Real Name   | Handle  | Aka  | Associated Groups / Companies | Associated Hacks  | Notable Research   |
+Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associated Hacks  | Notable Research Area  |
 |---|---|---|---|---|---|
 | Mark Abene   | Phiber Optik   |   |   |   |   |
 | Ryan Ackroyd  |  Kayla |   |   |   |   |
