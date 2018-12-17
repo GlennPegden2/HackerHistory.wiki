@@ -24,21 +24,24 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Bruce Fancher  | Dead Lord  |   |   |   |   |
 | Rob Fuller | Mubix |   |   |   |   |
 | Travis Goodspeed  |  |   |   |   |   |
-| Joe Grand  | Kingpin  |   |   |   |   |
+| Joe Grand  | Kingpin  |   | DefCon   |   |   |
 | Richard Greenblatt |   |   |   |   |   |
 | Virgil Griffith  | Romanpoet  |   |   |   |   |
 | Rop Gonggrijp |   |   |   |   |   |
 |  | Guccifer  |   |   |   |   |
 |  |  Guccifer 2.0 |   |   |   |   |
 | Jeremy Hammond |   |   |   |   |   |
+| Robert Hansen  | RSnake  |   |   |   |   |
 | Susan Headley  | Susan Thunder  |   |   |   |   |
+| Johan Helsinguis |   |   |   |   |   |
 | Markus Hess | hunter  |   |   |   |   |
 | Billy Hoffman |  Acidus |   |   |   |   |
 | George Hotz |  geohot |   |   |   |   |
 |  |  The Jester, hacktivist |   |   |   |   |
 | Jonathan James |   |   |   |   |   |
 | Jon Lech Johansen | |   |   |   | DeCSS  |
-| Dan Kaminsky | |   |   |   | DNS  |
+| Dan Kaminsky | Effugas |   |   |   | DNS  |
+| Samy Kamkar | |   | MySpace (Samy worm)   |   |   |
 | Dave Kennedy | ReL1k |   |   |   |   |
 | Karl Koch | hagbard  |   |   |   |   |
 | Alan Kotok |   |   |   |   |   |
@@ -49,7 +52,7 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 |  |  MafiaBoy |   |   |   |   |
 | Morgan Marquis-Boire |   |   |   |   |   |
 | Marc Mariffret | Chameleon  |   | Rhino9, FireEye  |   | Windows, Code Red  | 
-| Gary Mckinnon  | Solo  |   |   |   |   |
+| Gary Mckinnon  | Solo  | UK  |   | Army, Air Force, Navy and NASA   |   |
 | Jude Milhon | St. Jude  |   |   |   |   |
 | Charlie Miller |  |   |   |   | Apple products, Jeep  |
 | Kevin Mitnick  | Condor  | USA | Pacific Bell, DEC  |   |   |
@@ -65,13 +68,14 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Rafael Núñez  |  RaFa |   |   |   |   |
 | Tavis Ormandy  |   |   | Project Zero   |   |   |
 | Justin Tanner Petersen  | Agent Steal  |   |   |   |   |
-| Kevin Poulsen | Dark Dante   |   |   |   |   |
+| Kevin Poulsen | Dark Dante   |   |   | KIIS-FM, FBI  |   |
 |  | Grandmaster Ratte'  |   |   |   |   |
 | Christien Rioux () | DilDog  | US  | L0pht  |   |   |
 | Leonard Rose  |  Terminus |   |   |   |   |
 | Oxblood Ruffin |   |   |   |   |   |
 | Joanna Rutkowska |   |   |   |   | Rootkits, Qubes  |
 | Marco Ramilli |   |   |   |   |   |
+| Marc Rodgers | CyberJunkie, CJ | UK  | DefCon, Agents of a Hostile Power, Cloudflare  |   |   |
 | Peter Samson |   |   |   |   |   |
 | Jason Scott |  Sketch, SketchCow, The Slipped Disk. |   |   |   | Hacker History  |
 | Roman Seleznev  | Track2  |   |   |   |   |
