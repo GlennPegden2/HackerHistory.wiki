@@ -1,2 +1,6 @@
-Duk N Cover
-The WELL
+|Board Name   | Associated Groups  | Country  | Project & Incidents  | Notes   |
+|---|---|---|---|---|
+|The WELL   |   | USA  |   |   |
+|Duk N Cover   |   |   |   |   |
+|   |   |   |   |   |
+
