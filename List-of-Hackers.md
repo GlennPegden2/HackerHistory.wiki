@@ -1,4 +1,4 @@
-Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associated Hacks  | Notable Research Area  |
+Real Name   | Handle  | Nationality  | Associated Groups / Companies | Projects & Incidents  | Misc  |
 |---|---|---|---|---|---|
 | Mark Abene   | Phiber Optik   |   |   |   |   |
 | Ryan Ackroyd  |  Kayla |   |   |   |   |
@@ -51,14 +51,14 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Gordon Lyon |  Fyodor |   |   |   |   |
 |  |  MafiaBoy |   |   |   |   |
 | Morgan Marquis-Boire |   |   |   |   |   |
-| Marc Mariffret | Chameleon  |   | Rhino9, FireEye  |   | Windows, Code Red  | 
+| Marc Mariffret | Chameleon  |   | Rhino9, FireEye  |  Windows, Code Red |   | 
 | Gary Mckinnon  | Solo  | UK  |   | Army, Air Force, Navy and NASA   |   |
 | Jude Milhon | St. Jude  |   |   |   |   |
-| Charlie Miller |  |   |   |   | Apple products, Jeep  |
+| Charlie Miller |  |   |   |  Apple products, Jeep |   |
 | Kevin Mitnick  | Condor  | USA | Pacific Bell, DEC  |   |   |
 |  | Mixter  |   |   |   |   |
 | Hector Monsegur | Sabu   |   |   |   |   |
-| HD Moore |   |   |   |   | Metasploit  |
+| HD Moore |   |   |   | Metasploit  |   |
 | Robert Tappan Morris  | rtm  |   |   |   |   |
 | Dennis Moran  | Coolio  |   |   |   |   |
 | Jeff Moss  |  Dark Tangent |   |   |   |   |
@@ -73,14 +73,14 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Christien Rioux () | DilDog  | US  | L0pht  |   |   |
 | Leonard Rose  |  Terminus |   |   |   |   |
 | Oxblood Ruffin |   |   |   |   |   |
-| Joanna Rutkowska |   |   |   |   | Rootkits, Qubes  |
+| Joanna Rutkowska |   |   |   | Rootkits, Qubes  |   |
 | Marco Ramilli |   |   |   |   |   |
 | Marc Rodgers | CyberJunkie, CJ | UK  | DefCon, Agents of a Hostile Power, Cloudflare  |   |   |
 | Peter Samson |   |   |   |   |   |
-| Jason Scott |  Sketch, SketchCow, The Slipped Disk. |   |   |   | Hacker History  |
+| Jason Scott |  Sketch, SketchCow, The Slipped Disk. |   |   | Hacker History, Archive.org  |   |
 | Roman Seleznev  | Track2  |   |   |   |   |
 | Alisa Shevchenko |   |   |   |   |   |
-| Tsutomu Shimomura |   |   |   |   | Mitnick  |
+| Tsutomu Shimomura |   |   |   | Mitnick   |  |
 | Rich Skrenta |   |   |   |   |   |
 | Dmitry Sklyarov |   |   |   |   |   |
 | Edward Snowden |   |   |   |   |   |
@@ -94,7 +94,7 @@ Real Name   | Handle  | Nationality  | Associated Groups / Companies | Associate
 | Cris Thomas  | Space Rogue  |   |  L0pht  |   |   |
 | John Threat |   |   |   |   |   |
 |    | Topiary|  |   |   |   |
-| Boris Floricic | Tron | Ger   |   |   | Diplom  |
+| Boris Floricic | Tron | Ger   |   |  Diplom |   |
 | Justine Tunney |   |   |   |   |   |
 | Kimberley Vanvaeck | Gigabyte  |   |   |   |   |
 | Steve Wozniak | Woz  |   |   |   |   |
