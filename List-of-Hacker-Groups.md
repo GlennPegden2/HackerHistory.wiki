@@ -11,6 +11,7 @@
 | Eight Leg Groove Machine  | 8lgm   |   |   |   |
 | Equation Group  |   |   |   |   |
 | globalHell  |   |   | Patrick Gregory  |   |
+| Legion of Doom  | LoD   |   |   |   |
 | Level Seven Crew  |   |   |   |   |
 | Lizard Squad  |   |   |   |   |
 | LulzSec  |   | 2011  | Sabu  | HBGary, Fox.Com, Sony Picture, CIA  |
