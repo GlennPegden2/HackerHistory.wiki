@@ -1,4 +1,4 @@
-||Date  | Event  | Links and Refs   |   |    |
+|Date  | Event  | Links and Refs   |   |    |
 |---|---|---|---|---|
 | 05/07/1988  | Smashing The Stack Published  |   |   |   |
 | 09/05/1993  | First Def Con held  |   |   |   |
